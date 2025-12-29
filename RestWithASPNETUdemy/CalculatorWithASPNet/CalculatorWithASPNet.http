@@ -1,0 +1,6 @@
+@CalculatorWithASPNet_HostAddress = http://localhost:5237
+
+GET {{CalculatorWithASPNet_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

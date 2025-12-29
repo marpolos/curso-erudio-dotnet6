@@ -1,0 +1,8 @@
+.env
+appsettings*.json
+
+[Bb]in/
+[Oo]bj/
+
+.vs/
+.vscode
